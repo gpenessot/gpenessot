@@ -1,70 +1,62 @@
-# 👋 Hi, I'm Gaël Penessot
+# Gaël Penessot
 
-> **"Rends-toi visible par ce que tu produis."**
-> Visibility opens doors. Whether it's a deployed project, a technical article, or a shared analysis — what matters is that it exists publicly.
+**Arrête d'écrire du code que personne n'utilise. Livre des outils indispensables.**
 
-I spent 2 years posting tips, tutorials, and technical discoveries before monetizing anything. That consistency — not my MBA, not my 50+ certifications — built an audience of 30k on LinkedIn. Now I help others do the same.
+J'aide les data analysts à sortir leur travail du notebook : des apps déployées, du code relu, des outils que les équipes utilisent vraiment.
+Formateur Python data, auteur de [*Business Intelligence avec Python*](https://pim.ms/fXwQaXx) (ENI Éditions, 600+ exemplaires vendus). Basé à Dijon.
 
-📍 Dijon, France | ✍️ Content creator, author, trainer
+*Open source tools below are documented in English.*
 
 ---
 
-## 🔥 Products & Resources
+## Outils open source
 
-| | |
+| Projet | Ce qu'il fait |
 |---|---|
-| 📦 [**ShipData**](https://www.mes-formations-data.fr/formation/shipdata) | 3 professional Python boilerplates to deploy your first portfolio projects — **49€** |
-| 🗄️ [**SQL Mastery**](https://www.mes-formations-data.fr/formation/sql-mastery-beta) | Master SQL with DuckDB & Python — 87 exercises, zero installation — **97€** |
-| 🎓 [**Streamlit Unleashed**](https://www.mes-formations-data.fr/formation/streamlit-unleashed) | Build production-ready data apps that get noticed — **297€** |
-| 🏆 [**Portfolio Impactant**](https://www.mes-formations-data.fr/formation/portfolio-impactant) | Create a data portfolio that opens doors — **197€** *(Beta)* |
-| 🚀 [**BI avec Python**](https://www.mes-formations-data.fr/formation/bi-avec-python) | 6-week bootcamp: build what Power BI can't — Python, Streamlit, DuckDB, production deployment — **990€** |
-| 📘 [**Business Intelligence with Python**](https://pim.ms/fXwQaXx) | Bestselling book — 600+ copies sold, translated into Spanish — ENI Éditions |
-| 📩 [**DataGyver Newsletter**](https://pim.ms/t8Oupvs) | 1,500+ subscribers, 50% open rate — weekly Python/SQL insights |
-| 🎓 **LinkedIn Learning** | Polars course (February 2026) — 28M+ francophone learners |
+| [**StreamlitTurbo**](https://github.com/gpenessot/StreamlitTurbo) | Génère un projet Streamlit pro en 30 secondes : architecture propre, thème, uv, ruff |
+| [**streamlit-keep-alive**](https://github.com/gpenessot/streamlit-keep-alive) | Empêche la mise en veille de tes apps sur Streamlit Community Cloud, via GitHub Actions |
+<!-- | [**sqlhatch**](https://github.com/gpenessot/sqlhatch) | Requêtes SQL en lecture seule sur le dataframe filtré de ton app Streamlit | à décommenter à la sortie -->
 
-🌐 [mes-formations-data.fr](https://www.mes-formations-data.fr/)
+## Ressources gratuites
 
----
-
-## 💡 Modern Data Stack
-
-| **Domain**              | **Technologies**                                                                                     |
-|-------------------------|----------------------------------------------------------------------------------------------------|
-| **Modern Data Analysis** | ![polars](https://img.shields.io/badge/Polars-6A5ACD?style=flat&logo=python&logoColor=white) ![duckdb](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black) ![pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) |
-| **Data Visualization**  | ![Plotly](https://img.shields.io/badge/Plotly-239120?style=flat&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![marimo](https://img.shields.io/badge/Marimo-00A98F?style=flat&logo=python&logoColor=white) |
-| **Reporting**           | ![Quarto](https://img.shields.io/badge/Quarto-75AADB?style=flat&logo=quarto&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) |
-| **Machine Learning**    | ![scikit-learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![transformers](https://img.shields.io/badge/Transformers-0096C7?style=flat&logo=python&logoColor=white) ![spaCy](https://img.shields.io/badge/spaCy-7B16FF?style=flat&logo=python&logoColor=white) |
-| **Automation & APIs**   | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![uv](https://img.shields.io/badge/uv-000000?style=flat&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white) |
-| **DevOps**              | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-005571?style=flat&logo=github-actions&logoColor=white) |
+| Ressource | Pour qui |
+|---|---|
+| [**business_intelligence_with_python**](https://github.com/gpenessot/business_intelligence_with_python) | Le code du livre, chapitre par chapitre |
+| [**Git Survie**](https://www.mes-formations-data.fr/git-survie) | Les 20 % de Git qui couvrent 80 % du travail réel, en scénarios interactifs |
+| [**pimp-your-portfolio**](https://github.com/gpenessot/pimp-your-portfolio) | 15 idées de projets data pour un portfolio pro |
+| [**awesome-dirty-datasets**](https://github.com/gpenessot/awesome-dirty-datasets) | 20+ jeux de données volontairement sales pour s'entraîner au nettoyage |
+| [**git-for-analysts-starter**](https://github.com/gpenessot/git-for-analysts-starter) | Template pour mettre ses analyses sous Git proprement |
+| [**api-pour-analystes**](https://github.com/gpenessot/api-pour-analystes) | Exposer ses données en API avec FastAPI, Polars et Streamlit |
+| [**data-analyst-template**](https://github.com/gpenessot/data-analyst-template) | Structure de projet data analyst prête pour la production |
 
 ---
 
-## 🛠️ Open Source Projects
+## Travailler avec moi
 
-- 🐻 [**Baribal**](https://github.com/gpenessot/baribal) — R-style data wrangling for Python: `glimpse()`, `tabyl()`, `clean_names()` and more
-- 📊 [**Tech Trends Analyzer**](https://github.com/gpenessot/tech-trends-analyzer) — market intelligence dashboard for tracking technology adoption
+### [Hard Mode](https://www.mes-formations-data.fr/hard-mode)
 
----
+Reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.
 
-## 📈 Featured Articles
+Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu ouvres une PR par semaine, je la relis par écrit. Tu finis avec deux dépôts publics, dix revues de code visibles dedans, une CI verte et une publication que tu défends en public. Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
 
-- 📊 [Automate your real-time reports with Quarto, Python, and Plotly](https://medium.com/@gael.penessot/automate-your-real-time-reports-with-quarto-python-and-plotly-c2330ad2c01f)
-- 🚀 [The Beauty of Data: Matplotlib Meets Climate Visualization](https://medium.com/@gael.penessot/the-beauty-of-data-how-matplotlib-transformed-global-temperatures-into-visual-art-8e034fd21b69)
-- ✅ [Stop Wasting Time: Automate Your Presentation with Python](https://medium.com/@gael.penessot/stop-wasting-time-automate-your-presentation-with-python-a721fe39c8e5)
+### Formations en ligne
 
-[📝 Read all my articles on Medium](https://medium.com/@gael.penessot)
+| Formation | En une ligne | Prix |
+|---|---|---|
+| [**Streamlit Unleashed**](https://www.mes-formations-data.fr/formation/streamlit-unleashed) | Des apps data production-ready, du local au déploiement | 297€ |
+| [**Portfolio Impactant**](https://www.mes-formations-data.fr/formation/portfolio-impactant) | Un portfolio data qui ouvre des portes *(bêta)* | 197€ |
+| [**SQL Mastery**](https://www.mes-formations-data.fr/formation/sql-mastery-beta) | SQL avec DuckDB et Python, 87 exercices, zéro installation *(bêta)* | 97€ |
+| [**ShipData**](https://www.mes-formations-data.fr/formation/shipdata) | 3 boilerplates Python pour déployer tes premiers projets | 49€ |
 
----
-
-## 📬 Stay Connected
-
-- 👨‍💼 [LinkedIn – Gaël Penessot](https://linkedin.com/in/gael-penessot) — 30k+ followers
-- 📧 gael.penessot@data-decision.io
-- 🌐 [mes-formations-data.fr](https://www.mes-formations-data.fr/)
-- 📩 [DataGyver Newsletter](https://pim.ms/t8Oupvs) — 1,500+ subscribers, 50% open rate
+Tout le catalogue : [mes-formations-data.fr](https://www.mes-formations-data.fr/)
 
 ---
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/gpenessot?cardType=level&theme=github-dark&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card)
+## Me suivre
 
-![Profile views](https://komarev.com/ghpvc/?username=gpenessot)
+- **LinkedIn** : [Gaël Penessot](https://linkedin.com/in/gael-penessot), 30k+ abonnés
+- **Newsletter DataGyver** : [s'abonner](https://pim.ms/t8Oupvs), 1 500+ abonnés
+<!-- - **YouTube** : [la chaîne](URL) -->
+- **Contact** : gael.penessot@data-decision.io
+
+Stack du moment : Python, Polars, DuckDB, SQL, Streamlit, Quarto, marimo, uv, Docker, GitHub Actions.
