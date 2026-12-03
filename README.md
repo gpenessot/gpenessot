@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Gaël Penessot : arrête d'écrire du code que personne n'utilise, livre des outils indispensables" width="100%" />
+<img src="assets/banner.png" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle. Les bases du software engineering pour livrer en équipe." width="100%" />
 
 J'aide les data analysts à sortir leur travail du notebook : des apps déployées, du code relu, des outils que les équipes utilisent vraiment.
 Formateur Python data, auteur de [*Business Intelligence avec Python*](https://pim.ms/fXwQaXx) (ENI Éditions, 600+ exemplaires vendus, 2e édition à paraître). Basé à Dijon.
