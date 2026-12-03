@@ -12,7 +12,7 @@ Un accompagnement 1:1 pour reprendre un projet data en vrac, le remettre en lign
 
 Une PR par semaine, une revue écrite dedans sous deux jours ouvrés, un point de 30 minutes. Tu finis avec deux dépôts publics, dix revues de code visibles, une CI verte et une URL qui tourne sans toi. Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
 
-**[Voir le programme et candidater](https://www.mes-formations-data.fr/hard-mode)** · une entrée par mois
+**[Voir le programme et candidater](https://www.mes-formations-data.fr/hard-mode)** · deux entrées par mois
 
 ---
 
