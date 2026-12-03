@@ -1,16 +1,27 @@
 <img src="assets/banner.png" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle. Les bases du software engineering pour livrer en équipe." width="100%" />
 
-J'aide les data analysts à sortir leur travail du notebook : des apps déployées, du code relu, des outils que les équipes utilisent vraiment.
-Formateur Python data, auteur de [*Business Intelligence avec Python*](https://pim.ms/fXwQaXx) (ENI Éditions, 600+ exemplaires vendus, 2e édition à paraître). Basé à Dijon.
+J'aide les data analysts à mettre en prod, avec l'IA, sans perdre le contrôle : du code relu, des dépôts qu'un autre reprend en dix minutes, des apps qui tournent sans eux.
+Formateur Python data (DataScientest, OpenClassrooms, LinkedIn Learning), jury chez Simplon, auteur de [*Business Intelligence avec Python*](https://pim.ms/fXwQaXx) (ENI Éditions, 600+ exemplaires vendus, 2e édition mi-décembre 2026). Basé à Dijon.
 
-*Open source tools below are documented in English.*
+## [Hard Mode](https://www.mes-formations-data.fr/hard-mode) : dix semaines où quelqu'un relit ton code
+
+Un accompagnement 1:1 pour reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.
+
+- **Semaines 1 à 8, le chantier.** Tu reprends le poste d'un analyste parti sans passation : dépôt sans documentation, Postgres sans dictionnaire, API paginée, historique parquet.
+- **Semaines 9 et 10, le chef d'œuvre.** Ton sujet, dans le métier que tu vises, avec des données publiables. Puis une publication que tu défends en public.
+
+Une PR par semaine, une revue écrite dedans sous deux jours ouvrés, un point de 30 minutes. Tu finis avec deux dépôts publics, dix revues de code visibles, une CI verte et une URL qui tourne sans toi. Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
+
+**[Voir le programme et candidater](https://www.mes-formations-data.fr/hard-mode)** · une entrée par mois
+
+---
 
 ## Ma stack
 
 <table>
   <tr>
     <td><b>Données</b></td>
-    <td><img src="https://img.shields.io/badge/Python-1F212F?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /> <img src="https://img.shields.io/badge/Polars-1F212F?style=for-the-badge&logo=polars&logoColor=0075FF" alt="Polars" /> <img src="https://img.shields.io/badge/DuckDB-1F212F?style=for-the-badge&logo=duckdb&logoColor=FFF000" alt="DuckDB" /> <img src="https://img.shields.io/badge/SQL-1F212F?style=for-the-badge" alt="SQL" /></td>
+    <td><img src="https://img.shields.io/badge/Python-1F212F?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" /> <img src="https://img.shields.io/badge/Polars-1F212F?style=for-the-badge&logo=polars&logoColor=0075FF" alt="Polars" /> <img src="https://img.shields.io/badge/DuckDB-1F212F?style=for-the-badge&logo=duckdb&logoColor=FFF000" alt="DuckDB" /> <img src="https://img.shields.io/badge/SQL-1F212F?style=for-the-badge" alt="SQL" /> <img src="https://img.shields.io/badge/PostgreSQL-1F212F?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></td>
   </tr>
   <tr>
     <td><b>Apps et publication</b></td>
@@ -18,7 +29,7 @@ Formateur Python data, auteur de [*Business Intelligence avec Python*](https://p
   </tr>
   <tr>
     <td><b>Qualité et mise en prod</b></td>
-    <td><img src="https://img.shields.io/badge/uv-1F212F?style=for-the-badge&logo=uv&logoColor=DE5FE9" alt="uv" /> <img src="https://img.shields.io/badge/Ruff-1F212F?style=for-the-badge&logo=ruff&logoColor=D7FF64" alt="Ruff" /> <img src="https://img.shields.io/badge/pre--commit-1F212F?style=for-the-badge&logo=precommit&logoColor=FAB040" alt="pre-commit" /> <img src="https://img.shields.io/badge/Pydantic-1F212F?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" /> <img src="https://img.shields.io/badge/Git-1F212F?style=for-the-badge&logo=git&logoColor=F03C2E" alt="Git" /> <img src="https://img.shields.io/badge/Docker-1F212F?style=for-the-badge&logo=docker&logoColor=6172FF" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub_Actions-1F212F?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></td>
+    <td><img src="https://img.shields.io/badge/uv-1F212F?style=for-the-badge&logo=uv&logoColor=DE5FE9" alt="uv" /> <img src="https://img.shields.io/badge/Ruff-1F212F?style=for-the-badge&logo=ruff&logoColor=D7FF64" alt="Ruff" /> <img src="https://img.shields.io/badge/pytest-1F212F?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="pytest" /> <img src="https://img.shields.io/badge/pre--commit-1F212F?style=for-the-badge&logo=precommit&logoColor=FAB040" alt="pre-commit" /> <img src="https://img.shields.io/badge/Pydantic-1F212F?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" /> <img src="https://img.shields.io/badge/Git-1F212F?style=for-the-badge&logo=git&logoColor=F03C2E" alt="Git" /> <img src="https://img.shields.io/badge/Docker-1F212F?style=for-the-badge&logo=docker&logoColor=6172FF" alt="Docker" /> <img src="https://img.shields.io/badge/GitHub_Actions-1F212F?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" /></td>
   </tr>
   <tr>
     <td><b>IA</b></td>
@@ -40,7 +51,8 @@ Formateur Python data, auteur de [*Business Intelligence avec Python*](https://p
 
 | Ressource | Pour qui |
 |---|---|
-| [**business_intelligence_with_python**](https://github.com/gpenessot/business_intelligence_with_python) | Le code du livre, chapitre par chapitre |
+| [**business-intelligence-with-python-2nd-edition**](https://github.com/gpenessot/business-intelligence-with-python-2nd-edition) | Le code de la 2e édition du livre : uv, DuckDB, dbt, Streamlit, Quarto |
+| [**business_intelligence_with_python**](https://github.com/gpenessot/business_intelligence_with_python) | Le code de la 1re édition, chapitre par chapitre |
 | [**Git Survie**](https://www.mes-formations-data.fr/git-survie) | Les 20 % de Git qui couvrent 80 % du travail réel, en scénarios interactifs |
 | [**pimp-your-portfolio**](https://github.com/gpenessot/pimp-your-portfolio) | 15 idées de projets data pour un portfolio pro |
 | [**awesome-dirty-datasets**](https://github.com/gpenessot/awesome-dirty-datasets) | 20+ jeux de données volontairement sales pour s'entraîner au nettoyage |
@@ -50,17 +62,7 @@ Formateur Python data, auteur de [*Business Intelligence avec Python*](https://p
 
 ---
 
-## Travailler avec moi
-
-### [Hard Mode](https://www.mes-formations-data.fr/hard-mode) : apprendre la data en mode difficile
-
-Un accompagnement 1:1 pour reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.
-
-Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu ouvres une PR par semaine, je la relis par écrit. Tu finis avec deux dépôts publics, dix revues de code visibles dedans, une CI verte et une publication que tu défends en public. Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
-
-**[Voir le programme et candidater](https://www.mes-formations-data.fr/hard-mode)**
-
-### Formations en ligne
+## Formations en ligne
 
 | Formation | En une ligne | Prix |
 |---|---|---|
@@ -68,6 +70,7 @@ Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu ouvres 
 | [**Portfolio Impactant**](https://www.mes-formations-data.fr/formation/portfolio-impactant) | Un portfolio data qui ouvre des portes | 249€ |
 | [**SQL Mastery**](https://www.mes-formations-data.fr/formation/sql-mastery-beta) | SQL avec DuckDB et Python, 87 exercices, zéro installation | 97€ |
 | [**ShipData**](https://www.mes-formations-data.fr/formation/shipdata) | 3 boilerplates Python pour déployer tes premiers projets | 49€ |
+| [**DataCraft**](https://www.mes-formations-data.fr/formation/datacraft) | Du notebook chaotique au dépôt production-ready, ton code ou celui de l'IA | bêta en préparation |
 
 Tout le catalogue : [mes-formations-data.fr](https://www.mes-formations-data.fr/)
 
