@@ -1,0 +1,19 @@
+{
+  "username": "gpenessot",
+  "public_repos": 38,
+  "own_repos": 37,
+  "stars": 238,
+  "forks": 69,
+  "since_year": 2014,
+  "languages": [
+    { "name": "Python", "pct": 63, "color": "#8b5cf6" },
+    { "name": "HTML", "pct": 22, "color": "#d946ef" },
+    { "name": "Notebooks", "pct": 9, "color": "#34d399" },
+    { "name": "Autres", "pct": 6, "color": "#52525b" }
+  ],
+  "top_repos": [
+    { "name": "pimp-your-portfolio", "stars": 84, "forks": 25 },
+    { "name": "streamlit-app-template", "stars": 45, "forks": 19 },
+    { "name": "Automate-Presentation-Creation-with-Python", "stars": 25, "forks": 3 }
+  ]
+}
