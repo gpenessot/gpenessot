@@ -23,6 +23,7 @@ jobs:
       - name: Regenerate GitHub stats SVG
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python scripts/build_profile.py --stats-only
 
       - name: Commit updated stats if changed

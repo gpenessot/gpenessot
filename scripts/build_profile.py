@@ -303,12 +303,56 @@ def build_font_css(fonts: dict[str, str], include: tuple[str, ...]) -> str:
     return "<style>" + "".join(rules) + "</style>"
 
 
-def fetch_github_stats(username: str) -> dict[str, Any]:
+def fmt_int(n: int) -> str:
+    return f"{n:,}".replace(",", " ")
+
+
+def fetch_graphql_contributions(username: str, token: str) -> dict[str, int] | None:
+    query = """
+    query($login: String!) {
+      user(login: $login) {
+        contributionsCollection {
+          totalCommitContributions
+          totalPullRequestContributions
+          totalRepositoriesWithContributedCommits
+          contributionCalendar {
+            totalContributions
+          }
+        }
+      }
+    }
+    """
+    payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "User-Agent": "gpenessot-profile-builder",
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if data.get("errors"):
+        return None
+    cc = data["data"]["user"]["contributionsCollection"]
+    return {
+        "commits_12m": int(cc["totalCommitContributions"]),
+        "prs_12m": int(cc["totalPullRequestContributions"]),
+        "contributions_12m": int(cc["contributionCalendar"]["totalContributions"]),
+        "active_repos_12m": int(cc["totalRepositoriesWithContributedCommits"]),
+    }
+
+
+def fetch_github_stats(username: str, cached: dict[str, Any]) -> dict[str, Any]:
     headers = {
         "User-Agent": "gpenessot-profile-builder",
         "Accept": "application/vnd.github+json",
     }
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    stats_token = os.environ.get("STATS_TOKEN") or os.environ.get("GH_TOKEN")
+    token = stats_token or os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
@@ -375,6 +419,19 @@ def fetch_github_stats(username: str) -> dict[str, Any]:
         )[:3]
     ]
 
+    # Les stats commits/PR incluant les repos privés nécessitent un PAT (STATS_TOKEN).
+    # Sans STATS_TOKEN, on conserve les compteurs du cache pour ne pas les écraser avec public-only.
+    contrib: dict[str, int] = {
+        "commits_12m": int(cached.get("commits_12m", 0)),
+        "prs_12m": int(cached.get("prs_12m", 0)),
+        "contributions_12m": int(cached.get("contributions_12m", 0)),
+        "active_repos_12m": int(cached.get("active_repos_12m", 0)),
+    }
+    if stats_token:
+        gql = fetch_graphql_contributions(username, stats_token)
+        if gql:
+            contrib = gql
+
     return {
         "username": username,
         "public_repos": int(user.get("public_repos", len(repos))),
@@ -382,15 +439,17 @@ def fetch_github_stats(username: str) -> dict[str, Any]:
         "stars": stars,
         "forks": forks,
         "since_year": since_year,
+        **contrib,
         "languages": languages,
         "top_repos": top_repos,
     }
 
 
 def load_stats(offline: bool) -> dict[str, Any]:
+    cached = json.loads(STATS_CACHE_PATH.read_text(encoding="utf-8"))
     if not offline:
         try:
-            stats = fetch_github_stats(GITHUB_USER)
+            stats = fetch_github_stats(GITHUB_USER, cached)
             STATS_CACHE_PATH.write_text(
                 json.dumps(stats, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8",
@@ -398,7 +457,7 @@ def load_stats(offline: bool) -> dict[str, Any]:
             return stats
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             print(f"[warn] GitHub API indisponible ({exc}), repli sur stats_cache.json")
-    return json.loads(STATS_CACHE_PATH.read_text(encoding="utf-8"))
+    return cached
 
 
 def svg_hero_bio(fonts: dict[str, str]) -> str:
@@ -480,10 +539,14 @@ def svg_cta_pill(
 
 def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
     style = build_font_css(fonts, ("geist", "mono"))
-    stars = stats["stars"]
-    forks = stats["forks"]
-    public_repos = stats["public_repos"]
+    stars = fmt_int(stats["stars"])
+    forks = fmt_int(stats["forks"])
+    public_repos = fmt_int(stats["public_repos"])
     since_year = stats["since_year"]
+    commits_12m = fmt_int(stats["commits_12m"])
+    prs_12m = fmt_int(stats["prs_12m"])
+    contributions_12m = fmt_int(stats["contributions_12m"])
+    active_repos_12m = fmt_int(stats["active_repos_12m"])
     languages = stats["languages"]
     top_repos = stats["top_repos"]
 
@@ -498,7 +561,7 @@ def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
         if i == len(languages) - 1:
             w = max(8.0, (28.0 + total_w) - bar_x)
         bar_rects.append(
-            f'<rect x="{bar_x:.1f}" y="141" width="{w:.1f}" height="7" rx="3.5" fill="{lang["color"]}"/>'
+            f'<rect x="{bar_x:.1f}" y="201" width="{w:.1f}" height="7" rx="3.5" fill="{lang["color"]}"/>'
         )
         bar_x += w + gap
 
@@ -506,9 +569,9 @@ def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
     legend_x = 32
     legend_parts: list[str] = []
     for lang in languages[:4]:
-        legend_parts.append(f'<circle cx="{legend_x}" cy="168" r="3.5" fill="{lang["color"]}"/>')
+        legend_parts.append(f'<circle cx="{legend_x}" cy="227" r="3.5" fill="{lang["color"]}"/>')
         legend_parts.append(
-            f'<text x="{legend_x + 10}" y="172" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12">'
+            f'<text x="{legend_x + 10}" y="231" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12">'
             f'{esc(lang["name"])} <tspan fill="#71717a">{lang["pct"]} %</tspan></text>'
         )
         legend_x += max(86, len(lang["name"]) * 8 + 48)
@@ -518,8 +581,8 @@ def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
     repo_colors = ["#8b5cf6", "#a78bfa", "#d946ef"]
     repo_rows: list[str] = []
     for idx, repo in enumerate(top_repos[:3]):
-        y_text = 64 + idx * 49
-        y_bar = 72 + idx * 49
+        y_text = 70 + idx * 54
+        y_bar = 79 + idx * 54
         display_name = repo["name"]
         if len(display_name) > 29:
             display_name = display_name[:28] + "…"
@@ -531,28 +594,37 @@ def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
             f'  <rect x="470" y="{y_bar}" width="{fill_w:.1f}" height="5" rx="2.5" fill="{repo_colors[idx % len(repo_colors)]}"/>'
         )
 
-    return f"""<svg viewBox="0 0 900 194" width="900" height="194" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg viewBox="0 0 900 250" width="900" height="250" xmlns="http://www.w3.org/2000/svg">
   <defs>{style}</defs>
-  <rect x="0.5" y="0.5" width="899" height="193" rx="16" fill="#0e0e11" stroke="#27272a"/>
+  <rect x="0.5" y="0.5" width="899" height="249" rx="16" fill="#0e0e11" stroke="#27272a"/>
 
   <text x="28" y="32" fill="#a78bfa" font-family="{FONT_MONO}" font-size="12">ACTIVITÉ GITHUB · @GPENESSOT</text>
 
-  <rect x="28" y="46" width="192" height="58" rx="10" fill="#141417" stroke="#27272a"/>
-  <text x="42" y="72" fill="#fafafa" font-family="{FONT_BODY}" font-size="17.5" font-weight="800">{stars} étoiles</text>
-  <text x="42" y="92" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">{forks} forks cumulés</text>
+  <rect x="28" y="46" width="192" height="56" rx="10" fill="#141417" stroke="#27272a"/>
+  <text x="42" y="71" fill="#fafafa" font-family="{FONT_BODY}" font-size="17" font-weight="800">{stars} étoiles</text>
+  <text x="42" y="90" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">{forks} forks cumulés</text>
 
-  <rect x="230" y="46" width="192" height="58" rx="10" fill="#141417" stroke="#27272a"/>
-  <text x="244" y="72" fill="#fafafa" font-family="{FONT_BODY}" font-size="17.5" font-weight="800">{public_repos} repos publics</text>
-  <text x="244" y="92" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">Sur GitHub depuis {since_year}</text>
+  <rect x="230" y="46" width="192" height="56" rx="10" fill="#141417" stroke="#27272a"/>
+  <text x="244" y="71" fill="#fafafa" font-family="{FONT_BODY}" font-size="17" font-weight="800">{public_repos} repos publics</text>
+  <text x="244" y="90" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">Sur GitHub depuis {since_year}</text>
 
-  <text x="28" y="131" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5" font-weight="600">Langages principaux</text>
+  <rect x="28" y="110" width="192" height="56" rx="10" fill="#141417" stroke="#27272a"/>
+  <text x="42" y="135" fill="#fafafa" font-family="{FONT_BODY}" font-size="17" font-weight="800">{commits_12m} commits</text>
+  <text x="42" y="154" fill="#a78bfa" font-family="{FONT_BODY}" font-size="12">Sur les 12 derniers mois</text>
+
+  <rect x="230" y="110" width="192" height="56" rx="10" fill="#141417" stroke="#27272a"/>
+  <text x="244" y="135" fill="#fafafa" font-family="{FONT_BODY}" font-size="17" font-weight="800">{prs_12m} pull requests</text>
+  <text x="244" y="154" fill="#e879f9" font-family="{FONT_BODY}" font-size="12">{contributions_12m} contributions / an</text>
+
+  <text x="28" y="191" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5" font-weight="600">Langages principaux</text>
   {"".join(bar_rects)}
   {"".join(legend_parts)}
 
-  <line x1="446" y1="22" x2="446" y2="174" stroke="#27272a" stroke-width="1"/>
+  <line x1="446" y1="22" x2="446" y2="230" stroke="#27272a" stroke-width="1"/>
 
   <text x="470" y="32" fill="#e879f9" font-family="{FONT_MONO}" font-size="12">REPOS PUBLICS LES PLUS ÉTOILÉS</text>
 {chr(10).join(repo_rows)}
+  <text x="470" y="231" fill="#71717a" font-family="{FONT_MONO}" font-size="12">{active_repos_12m} dépôts actifs sur les 12 derniers mois</text>
 </svg>
 """
 

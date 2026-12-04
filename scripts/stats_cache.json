@@ -5,6 +5,10 @@
   "stars": 238,
   "forks": 69,
   "since_year": 2014,
+  "commits_12m": 1412,
+  "prs_12m": 77,
+  "contributions_12m": 1521,
+  "active_repos_12m": 43,
   "languages": [
     { "name": "Python", "pct": 63, "color": "#8b5cf6" },
     { "name": "HTML", "pct": 22, "color": "#d946ef" },
