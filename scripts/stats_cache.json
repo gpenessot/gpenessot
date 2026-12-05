@@ -10,14 +10,42 @@
   "contributions_12m": 1521,
   "active_repos_12m": 43,
   "languages": [
-    { "name": "Python", "pct": 63, "color": "#8b5cf6" },
-    { "name": "HTML", "pct": 22, "color": "#d946ef" },
-    { "name": "Notebooks", "pct": 9, "color": "#34d399" },
-    { "name": "Autres", "pct": 6, "color": "#52525b" }
+    {
+      "name": "Python",
+      "pct": 64,
+      "color": "#8b5cf6"
+    },
+    {
+      "name": "HTML",
+      "pct": 21,
+      "color": "#d946ef"
+    },
+    {
+      "name": "Notebooks",
+      "pct": 9,
+      "color": "#34d399"
+    },
+    {
+      "name": "Autres",
+      "pct": 6,
+      "color": "#52525b"
+    }
   ],
   "top_repos": [
-    { "name": "pimp-your-portfolio", "stars": 84, "forks": 25 },
-    { "name": "streamlit-app-template", "stars": 45, "forks": 19 },
-    { "name": "Automate-Presentation-Creation-with-Python", "stars": 25, "forks": 3 }
+    {
+      "name": "pimp-your-portfolio",
+      "stars": 84,
+      "forks": 25
+    },
+    {
+      "name": "streamlit-app-template",
+      "stars": 45,
+      "forks": 19
+    },
+    {
+      "name": "Automate-Presentation-Creation-with-Python",
+      "stars": 25,
+      "forks": 3
+    }
   ]
 }
