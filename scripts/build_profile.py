@@ -641,25 +641,30 @@ def svg_hard_mode(fonts: dict[str, str]) -> str:
   </defs>
   <rect x="0.5" y="0.5" width="899" height="247" rx="16" fill="url(#hmBg)" stroke="#352922"/>
 
-  <rect x="32" y="24" width="114" height="25" rx="12.5" fill="rgba(234,120,43,0.16)" stroke="rgba(234,120,43,0.42)"/>
-  <text x="48" y="40.5" fill="#fdba74" font-family="{FONT_BODY}" font-size="12" font-weight="700">10 SEMAINES</text>
-  <rect x="156" y="24" width="154" height="25" rx="12.5" fill="rgba(255,255,255,0.05)" stroke="#352922"/>
-  <text x="172" y="40.5" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12" font-weight="500">Accompagnement 1:1</text>
-  <rect x="320" y="24" width="144" height="25" rx="12.5" fill="rgba(251,191,36,0.10)" stroke="rgba(251,191,36,0.28)"/>
-  <text x="336" y="40.5" fill="#fcd34d" font-family="{FONT_BODY}" font-size="12" font-weight="500">2 entrées par mois</text>
+  <rect x="32" y="24" width="214" height="25" rx="12.5" fill="rgba(234,120,43,0.16)" stroke="rgba(234,120,43,0.42)"/>
+  <text x="48" y="40.5" fill="#fdba74" font-family="{FONT_BODY}" font-size="11.5" font-weight="700">ANTI-BOOTCAMP · 10 SEMAINES</text>
+  <rect x="256" y="24" width="154" height="25" rx="12.5" fill="rgba(255,255,255,0.05)" stroke="#352922"/>
+  <text x="272" y="40.5" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12" font-weight="500">Accompagnement 1:1</text>
+  <rect x="420" y="24" width="144" height="25" rx="12.5" fill="rgba(251,191,36,0.10)" stroke="rgba(251,191,36,0.28)"/>
+  <text x="436" y="40.5" fill="#fcd34d" font-family="{FONT_BODY}" font-size="12" font-weight="500">2 entrées par mois</text>
 
   <text x="32" y="88" fill="#fafafa" font-family="{FONT_BODY}" font-size="30" font-weight="800">Hard<tspan fill="#ea782b">·</tspan>Mode</text>
-  <text x="204" y="87" fill="#d4d4d8" font-family="{FONT_SERIF}" font-style="italic" font-size="27">— dix semaines où quelqu&apos;un relit ton code</text>
+  <text x="204" y="87" fill="#d4d4d8" font-family="{FONT_SERIF}" font-style="italic" font-size="25">— l&apos;anti-bootcamp data, les mains dans le cambouis</text>
 
-  <rect x="32" y="106" width="408" height="74" rx="12" fill="#191411" stroke="#352922"/>
-  <text x="48" y="128" fill="#fb923c" font-family="{FONT_MONO}" font-size="12">Semaines 1 à 8 · Le chantier</text>
-  <text x="48" y="148" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5">Reprendre un projet data en vrac : dépôt sans doc,</text>
-  <text x="48" y="166" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5">Postgres sans dictionnaire, API paginée, parquet.</text>
+  <rect x="32" y="108" width="268" height="72" rx="12" fill="#191411" stroke="#352922"/>
+  <text x="46" y="130" fill="#fb923c" font-family="{FONT_MONO}" font-size="11.5">01 · GIT EN ÉQUIPE</text>
+  <text x="46" y="150" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="12.5">Branches, pull requests, revues</text>
+  <text x="46" y="167" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">de code et historique propre.</text>
 
-  <rect x="460" y="106" width="408" height="74" rx="12" fill="#191411" stroke="#352922"/>
-  <text x="476" y="128" fill="#fbbf24" font-family="{FONT_MONO}" font-size="12">Semaines 9 et 10 · Le chef d&apos;œuvre</text>
-  <text x="476" y="148" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5">Ton sujet dans le métier visé, données publiables,</text>
-  <text x="476" y="166" fill="#d4d4d8" font-family="{FONT_BODY}" font-size="12.5">puis une publication que tu défends en public.</text>
+  <rect x="316" y="108" width="268" height="72" rx="12" fill="#191411" stroke="#352922"/>
+  <text x="330" y="130" fill="#fbbf24" font-family="{FONT_MONO}" font-size="11.5">02 · SOFTWARE ENGINEERING</text>
+  <text x="330" y="150" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="12.5">Tests, CI, architecture modulaire,</text>
+  <text x="330" y="167" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">qualité et mise en production.</text>
+
+  <rect x="600" y="108" width="268" height="72" rx="12" fill="#191411" stroke="#352922"/>
+  <text x="614" y="130" fill="#c4b5fd" font-family="{FONT_MONO}" font-size="11.5">03 · DEV AGENTIQUE DATA</text>
+  <text x="614" y="150" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="12.5">Piloter des agents IA avec méthode,</text>
+  <text x="614" y="167" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="12">vérifier et défendre chaque ligne.</text>
 
   <rect x="32" y="196" width="256" height="32" rx="10" fill="#ea782b"/>
   <text x="50" y="216.5" fill="#120f0d" font-family="{FONT_BODY}" font-size="13" font-weight="700">Voir le programme et candidater</text>
@@ -866,7 +871,7 @@ def build_readme(stats: dict[str, Any]) -> str:
 
 <p align="center">
   <a href="https://www.mes-formations-data.fr/hard-mode">
-    <img src="assets/hard-mode.svg" alt="Hard Mode : dix semaines où quelqu'un relit ton code" width="100%" />
+    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
   </a>
 </p>
 

@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://www.mes-formations-data.fr/hard-mode">
-    <img src="assets/hard-mode.svg" alt="Hard Mode : dix semaines où quelqu'un relit ton code" width="100%" />
+    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
   </a>
 </p>
 
