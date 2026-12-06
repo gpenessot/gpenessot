@@ -6,7 +6,8 @@
       <stop offset="100%" stop-color="#d946ef"/>
     </linearGradient>
   </defs>
-  <text x="0" y="30" fill="#fafafa" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="30">Ma stack<tspan fill="url(#hg-stack)" font-family="'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif" font-style="normal" font-weight="700" font-size="25" dx="6">production-ready.</tspan></text>
+  <!-- Fond transparent : gris neutre lisible en thème clair comme sombre (~4.4:1 sur les deux). -->
+  <text x="0" y="30" fill="#787880" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-style="italic" font-size="30">Ma stack<tspan fill="url(#hg-stack)" font-family="'Geist', ui-sans-serif, system-ui, -apple-system, sans-serif" font-style="normal" font-weight="700" font-size="25" dx="6">production-ready.</tspan></text>
   <text x="900" y="28" text-anchor="end" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12">100 % open source</text>
   <line x1="0" y1="42" x2="900" y2="42" stroke="#27272a" stroke-width="1"/>
 </svg>

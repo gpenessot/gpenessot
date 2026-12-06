@@ -12,22 +12,22 @@
   "languages": [
     {
       "name": "Python",
-      "pct": 64,
+      "pct": 81,
       "color": "#8b5cf6"
     },
     {
-      "name": "HTML",
-      "pct": 21,
+      "name": "Notebooks",
+      "pct": 11,
       "color": "#d946ef"
     },
     {
-      "name": "Notebooks",
-      "pct": 9,
+      "name": "JavaScript",
+      "pct": 4,
       "color": "#34d399"
     },
     {
       "name": "Autres",
-      "pct": 6,
+      "pct": 4,
       "color": "#52525b"
     }
   ],
