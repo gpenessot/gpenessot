@@ -50,6 +50,11 @@ ICON_SUBSTACK = (
     "M22.54 0H1.46v2.836h21.08V0z"
 )
 
+ICON_MAIL = (
+    "M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2z"
+    "m0 4-8 5-8-5V6l8 5 8-5v2z"
+)
+
 MARIMO_LOGO_B64 = (
     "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"
 )
@@ -201,78 +206,19 @@ RESOURCES = [
     },
 ]
 
+# ponytail: liens texte, pas de cartes ni de prix ; le détail vit sur le site.
 FORMATIONS = [
-    {
-        "file": "form-streamlit.svg",
-        "title": "Streamlit Unleashed",
-        "desc": "Des apps data production-ready, du local au déploiement.",
-        "price": "297 €",
-        "tag": "Best seller",
-        "accent": "#f87171",
-        "highlight": True,
-        "url": "https://www.mes-formations-data.fr/formation/streamlit-unleashed",
-    },
-    {
-        "file": "form-portfolio.svg",
-        "title": "Portfolio Impactant",
-        "desc": "Un portfolio data qui ouvre des portes.",
-        "price": "249 €",
-        "tag": "Carrière",
-        "accent": "#e879f9",
-        "highlight": False,
-        "url": "https://www.mes-formations-data.fr/formation/portfolio-impactant",
-    },
-    {
-        "file": "form-sql.svg",
-        "title": "SQL Mastery",
-        "desc": "SQL avec DuckDB et Python, 87 exercices, zéro installation.",
-        "price": "97 €",
-        "tag": "87 exercices",
-        "accent": "#fbbf24",
-        "highlight": False,
-        "url": "https://www.mes-formations-data.fr/formation/sql-mastery-beta",
-    },
-    {
-        "file": "form-shipdata.svg",
-        "title": "ShipData",
-        "desc": "3 boilerplates Python pour déployer tes premiers projets.",
-        "price": "49 €",
-        "tag": "Boilerplates",
-        "accent": "#34d399",
-        "highlight": False,
-        "url": "https://www.mes-formations-data.fr/formation/shipdata",
-    },
+    ("Streamlit Unleashed", "https://www.mes-formations-data.fr/formation/streamlit-unleashed"),
+    ("Portfolio Impactant", "https://www.mes-formations-data.fr/formation/portfolio-impactant"),
+    ("SQL Mastery", "https://www.mes-formations-data.fr/formation/sql-mastery-beta"),
+    ("ShipData", "https://www.mes-formations-data.fr/formation/shipdata"),
 ]
 
-SOCIALS = [
-    {
-        "file": "social-linkedin.svg",
-        "k": "LinkedIn",
-        "v": "Gaël Penessot",
-        "s": "30k+ abonnés",
-        "c": "#a78bfa",
-        "url": "https://linkedin.com/in/gael-penessot",
-        "email": False,
-    },
-    {
-        "file": "social-datagyver.svg",
-        "k": "Newsletter",
-        "v": "DataGyver",
-        "s": "1 500+ abonnés",
-        "c": "#e879f9",
-        "url": "https://pim.ms/t8Oupvs",
-        "email": False,
-    },
-    {
-        "file": "social-email.svg",
-        "k": "Contact direct",
-        "v": "gael.penessot@data-decision.io",
-        "s": "Dijon, France",
-        "c": "#34d399",
-        "url": "mailto:gael.penessot@data-decision.io",
-        "email": True,
-    },
-]
+CONTACT_EMAIL = "gael.penessot@data-decision.io"
+
+# Largeur fixe des cartes : deux par ligne sur desktop (README ~846 px),
+# une par ligne et lisible sur mobile (max-width: 100 % côté GitHub).
+CARD_WIDTH = 410
 
 
 def esc(text: str) -> str:
@@ -383,7 +329,8 @@ def fetch_github_stats(username: str, cached: dict[str, Any]) -> dict[str, Any]:
     lang_counts: Counter[str] = Counter()
     for r in own_repos:
         lang = r.get("language")
-        if lang:
+        # HTML = sorties Quarto/notebooks publiées, pas du code écrit : brouille le signal.
+        if lang and lang != "HTML":
             lang_counts["Notebooks" if lang == "Jupyter Notebook" else lang] += 1
 
     total_typed = sum(lang_counts.values()) or 1
@@ -462,7 +409,8 @@ def load_stats(offline: bool) -> dict[str, Any]:
 
 def svg_hero_bio(fonts: dict[str, str]) -> str:
     style = build_font_css(fonts, ("geist", "serif"))
-    return f"""<svg viewBox="0 0 900 326" width="900" height="326" xmlns="http://www.w3.org/2000/svg">
+    # Bio et références sont en texte HTML sous le hero (lisible mobile, indexable).
+    return f"""<svg viewBox="0 0 900 190" width="900" height="190" xmlns="http://www.w3.org/2000/svg">
   <defs>
     {style}
     <pattern id="gGrid" width="48" height="48" patternUnits="userSpaceOnUse">
@@ -477,9 +425,9 @@ def svg_hero_bio(fonts: dict[str, str]) -> str:
       <stop offset="100%" stop-color="#d946ef"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="899" height="325" rx="16" fill="#050508" stroke="#27272a"/>
-  <rect x="1" y="1" width="898" height="324" rx="15.5" fill="url(#gGrid)"/>
-  <rect x="1" y="1" width="898" height="324" rx="15.5" fill="url(#gGlow)"/>
+  <rect x="0.5" y="0.5" width="899" height="189" rx="16" fill="#050508" stroke="#27272a"/>
+  <rect x="1" y="1" width="898" height="188" rx="15.5" fill="url(#gGrid)"/>
+  <rect x="1" y="1" width="898" height="188" rx="15.5" fill="url(#gGlow)"/>
 
   <rect x="36" y="28" width="290" height="28" rx="14" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.34)"/>
   <circle cx="52" cy="42" r="3.5" fill="#34d399"/>
@@ -487,14 +435,6 @@ def svg_hero_bio(fonts: dict[str, str]) -> str:
 
   <text x="36" y="108" fill="#fafafa" font-family="{FONT_SERIF}" font-style="italic" font-size="48">Mets en prod avec l&apos;IA,</text>
   <text x="36" y="154" fill="url(#gBrand)" font-family="{FONT_BODY}" font-weight="800" font-size="40" letter-spacing="-1.2">sans perdre le contrôle.</text>
-
-  <line x1="36" y1="180" x2="864" y2="180" stroke="#27272a" stroke-width="1"/>
-
-  <text x="36" y="210" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="15.5" font-weight="400">J&apos;aide les data analysts à mettre en prod, avec l&apos;IA, sans perdre le contrôle : du code relu,</text>
-  <text x="36" y="234" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="15.5" font-weight="400">des dépôts qu&apos;un autre reprend en dix minutes, des apps qui tournent sans eux.</text>
-
-  <text x="36" y="272" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="13.5" font-weight="400">Formateur Python data (DataScientest, OpenClassrooms, LinkedIn Learning) · Jury chez Simplon</text>
-  <text x="36" y="295" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="13.5" font-weight="400">Auteur de <tspan fill="#c4b5fd" font-weight="600">Business Intelligence avec Python</tspan> (ENI Éditions · 600+ ex. · 2e édition mi-décembre 2026)</text>
 </svg>
 """
 
@@ -503,24 +443,10 @@ def svg_cta_pill(
     fonts: dict[str, str],
     label: str,
     width: int,
-    primary: bool = False,
     icon_path: str | None = None,
     icon_color: str = "#a78bfa",
 ) -> str:
     style = build_font_css(fonts, ("geist",))
-    if primary:
-        return f"""<svg viewBox="0 0 {width} 30" width="{width}" height="30" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    {style}
-    <linearGradient id="ctaV" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="100%" stop-color="#7c3aed"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="29" rx="14.5" fill="url(#ctaV)" stroke="rgba(196,181,253,0.4)"/>
-  <text x="{width / 2:g}" y="19" text-anchor="middle" fill="#ffffff" font-family="{FONT_BODY}" font-size="12" font-weight="600">{esc(label)}</text>
-</svg>
-"""
     icon_svg = (
         f'<svg x="13" y="8.5" width="13" height="13" viewBox="0 0 24 24">'
         f'<path fill="{icon_color}" d="{icon_path}"/></svg>'
@@ -688,7 +614,8 @@ def svg_heading(
       <stop offset="100%" stop-color="#d946ef"/>
     </linearGradient>
   </defs>
-  <text x="0" y="30" fill="#fafafa" font-family="{FONT_SERIF}" font-style="italic" font-size="30">{esc(serif_part)}<tspan fill="url(#hg-{grad_id})" font-family="{FONT_BODY}" font-style="normal" font-weight="700" font-size="25" dx="6">{esc(grad_part)}</tspan></text>
+  <!-- Fond transparent : gris neutre lisible en thème clair comme sombre (~4.4:1 sur les deux). -->
+  <text x="0" y="30" fill="#787880" font-family="{FONT_SERIF}" font-style="italic" font-size="30">{esc(serif_part)}<tspan fill="url(#hg-{grad_id})" font-family="{FONT_BODY}" font-style="normal" font-weight="700" font-size="25" dx="6">{esc(grad_part)}</tspan></text>
   <text x="900" y="28" text-anchor="end" fill="#71717a" font-family="{FONT_MONO}" font-size="12">{esc(right_label)}</text>
   <line x1="0" y1="42" x2="900" y2="42" stroke="#27272a" stroke-width="1"/>
 </svg>
@@ -699,8 +626,9 @@ def svg_cat_label(fonts: dict[str, str], text: str, dot_color: str) -> str:
     style = build_font_css(fonts, ("geist",))
     return f"""<svg viewBox="0 0 165 26" width="165" height="26" xmlns="http://www.w3.org/2000/svg">
   <defs>{style}</defs>
-  <circle cx="6" cy="13" r="3.5" fill="{dot_color}"/>
-  <text x="18" y="17" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="13" font-weight="600">{esc(text)}</text>
+  <rect x="0.5" y="0.5" width="164" height="25" rx="12.5" fill="#141417" stroke="#27272a"/>
+  <circle cx="13" cy="13" r="3.5" fill="{dot_color}"/>
+  <text x="24" y="17.5" fill="#e4e4e7" font-family="{FONT_BODY}" font-size="13" font-weight="600">{esc(text)}</text>
 </svg>
 """
 
@@ -745,52 +673,6 @@ def svg_resource_card(fonts: dict[str, str], item: dict[str, Any]) -> str:
 """
 
 
-def svg_formation_card(fonts: dict[str, str], item: dict[str, Any]) -> str:
-    style = build_font_css(fonts, ("geist",))
-    fill = "#12101a" if item["highlight"] else "#0e0e11"
-    stroke = "rgba(139,92,246,0.42)" if item["highlight"] else "#27272a"
-    return f"""<svg viewBox="0 0 444 112" width="444" height="112" xmlns="http://www.w3.org/2000/svg">
-  <defs>{style}</defs>
-  <rect x="0.5" y="0.5" width="443" height="111" rx="14" fill="{fill}" stroke="{stroke}"/>
-  <rect x="20" y="16" width="98" height="22" rx="11" fill="#141417" stroke="#27272a"/>
-  <text x="69" y="31" text-anchor="middle" fill="{item['accent']}" font-family="{FONT_BODY}" font-size="12" font-weight="600">{esc(item['tag'])}</text>
-  <text x="422" y="34" text-anchor="end" fill="#fafafa" font-family="{FONT_BODY}" font-size="18" font-weight="700">{esc(item['price'])}</text>
-  <text x="20" y="66" fill="#fafafa" font-family="{FONT_BODY}" font-size="16.5" font-weight="700">{esc(item['title'])}</text>
-  <text x="20" y="91" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="13">{esc(item['desc'])}</text>
-</svg>
-"""
-
-
-def svg_datacraft_card(fonts: dict[str, str]) -> str:
-    style = build_font_css(fonts, ("geist",))
-    return f"""<svg viewBox="0 0 900 112" width="900" height="112" xmlns="http://www.w3.org/2000/svg">
-  <defs>{style}</defs>
-  <rect x="0.5" y="0.5" width="899" height="111" rx="14" fill="#0e0e11" stroke="#27272a"/>
-  <rect x="20" y="16" width="144" height="22" rx="11" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.32)"/>
-  <text x="92" y="31" text-anchor="middle" fill="#c4b5fd" font-family="{FONT_BODY}" font-size="12" font-weight="600">Bêta en préparation</text>
-  <text x="860" y="32" text-anchor="end" fill="#a78bfa" font-family="{FONT_BODY}" font-size="13" font-weight="600">Découvrir</text>
-  <svg x="865" y="21" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
-  </svg>
-  <text x="20" y="66" fill="#fafafa" font-family="{FONT_BODY}" font-size="16.5" font-weight="700">DataCraft</text>
-  <text x="20" y="91" fill="#a1a1aa" font-family="{FONT_BODY}" font-size="13">Du notebook chaotique au dépôt production-ready, ton code ou celui de l&apos;IA.</text>
-</svg>
-"""
-
-
-def svg_social_card(fonts: dict[str, str], item: dict[str, Any]) -> str:
-    style = build_font_css(fonts, ("geist",))
-    val_size = "14" if item["email"] else "16.5"
-    return f"""<svg viewBox="0 0 292 92" width="292" height="92" xmlns="http://www.w3.org/2000/svg">
-  <defs>{style}</defs>
-  <rect x="0.5" y="0.5" width="291" height="91" rx="14" fill="#0e0e11" stroke="#27272a"/>
-  <text x="20" y="27" fill="#71717a" font-family="{FONT_BODY}" font-size="12" font-weight="500">{esc(item['k'])}</text>
-  <text x="20" y="53" fill="#fafafa" font-family="{FONT_BODY}" font-size="{val_size}" font-weight="700">{esc(item['v'])}</text>
-  <text x="20" y="76" fill="{item['c']}" font-family="{FONT_BODY}" font-size="13" font-weight="500">{esc(item['s'])}</text>
-</svg>
-"""
-
-
 def shield_img_tag(label: str, shield_name: str, logo: str | None, logo_color: str | None) -> str:
     if logo == "custom-marimo":
         encoded = urllib.parse.quote(f"data:image/png;base64,{MARIMO_LOGO_B64}", safe="")
@@ -824,43 +706,45 @@ def build_readme(stats: dict[str, Any]) -> str:
             f'  </tr>'
         )
 
+    os_cards = "\n  ".join(
+        f'<a href="{o["url"]}"><img src="assets/{o["file"]}" alt="{esc(o["name"])}" width="{CARD_WIDTH}" /></a>'
+        for o in OPEN_SOURCE
+    )
+
     res_pairs: list[str] = []
     for i in range(0, len(RESOURCES), 2):
         pair = RESOURCES[i : i + 2]
         line = "\n  ".join(
-            f'<a href="{r["url"]}"><img src="assets/{r["file"]}" alt="{esc(r["title"])}" width="49%" /></a>'
+            f'<a href="{r["url"]}"><img src="assets/{r["file"]}" alt="{esc(r["title"])}" width="{CARD_WIDTH}" /></a>'
             for r in pair
         )
         res_pairs.append("  " + line)
 
-    form_pairs: list[str] = []
-    for i in range(0, len(FORMATIONS), 2):
-        pair = FORMATIONS[i : i + 2]
-        line = "\n  ".join(
-            f'<a href="{c["url"]}"><img src="assets/{c["file"]}" alt="{esc(c["title"])} - {esc(c["price"])}" width="49%" /></a>'
-            for c in pair
-        )
-        form_pairs.append("  " + line)
-
-    social_links = "\n  ".join(
-        f'<a href="{s["url"]}"><img src="assets/{s["file"]}" alt="{esc(s["k"])} - {esc(s["v"])}" width="32%" /></a>'
-        for s in SOCIALS
-    )
+    formation_links = " · ".join(f'<a href="{url}">{esc(title)}</a>' for title, url in FORMATIONS)
 
     stats_alt = "Statistiques GitHub de Gaël Penessot (@gpenessot)"
 
     return f"""<p align="center">
   <a href="https://www.mes-formations-data.fr">
-    <img src="assets/hero-bio.svg" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle. J'aide les data analysts à mettre en prod : du code relu, des dépôts qu'un autre reprend en dix minutes, des apps qui tournent sans eux." width="100%" />
+    <img src="assets/hero-bio.svg" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle." width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.mes-formations-data.fr/hard-mode"><img src="assets/cta-hard-mode.svg" alt="Hard Mode 1:1" height="30" /></a>
+  <b>J'aide les data analysts à mettre en prod</b> : du code relu, des dépôts qu'un autre reprend en dix minutes, des apps qui tournent sans eux.
+</p>
+
+<p align="center"><sub>
+  Formateur Python data (DataScientest, OpenClassrooms, LinkedIn Learning) · Jury chez Simplon<br/>
+  Auteur de <b>Business Intelligence avec Python</b> (ENI Éditions · 600+ ex. · 2e édition mi-décembre 2026)
+</sub></p>
+
+<p align="center">
   <a href="https://pim.ms/fXwQaXx"><img src="assets/cta-livre.svg" alt="Livre ENI · 600+ ex." height="30" /></a>
   <a href="https://www.mes-formations-data.fr/"><img src="assets/cta-site.svg" alt="mes-formations-data.fr" height="30" /></a>
   <a href="https://linkedin.com/in/gael-penessot"><img src="assets/cta-linkedin.svg" alt="LinkedIn · 30k+" height="30" /></a>
   <a href="https://pim.ms/t8Oupvs"><img src="assets/cta-datagyver.svg" alt="DataGyver · 1 500+" height="30" /></a>
+  <a href="mailto:{CONTACT_EMAIL}"><img src="assets/cta-contact.svg" alt="Contact : {CONTACT_EMAIL}" height="30" /></a>
 </p>
 
 <p align="center">
@@ -869,10 +753,10 @@ def build_readme(stats: dict[str, Any]) -> str:
   </a>
 </p>
 
+<p align="center"><img src="assets/heading-open-source.svg" alt="Outils open source" width="100%" /></p>
+
 <p align="center">
-  <a href="https://www.mes-formations-data.fr/hard-mode">
-    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
-  </a>
+  {os_cards}
 </p>
 
 <p align="center"><img src="assets/heading-stack.svg" alt="Ma stack production-ready" width="100%" /></p>
@@ -881,29 +765,20 @@ def build_readme(stats: dict[str, Any]) -> str:
 {chr(10).join(stack_rows_html)}
 </table>
 
-<p align="center"><img src="assets/heading-open-source.svg" alt="Outils open source" width="100%" /></p>
-
-<p align="center">
-  <a href="{OPEN_SOURCE[0]['url']}"><img src="assets/{OPEN_SOURCE[0]['file']}" alt="{OPEN_SOURCE[0]['name']}" width="49%" /></a>
-  <a href="{OPEN_SOURCE[1]['url']}"><img src="assets/{OPEN_SOURCE[1]['file']}" alt="{OPEN_SOURCE[1]['name']}" width="49%" /></a>
-</p>
-
 <p align="center"><img src="assets/heading-ressources.svg" alt="Ressources gratuites" width="100%" /></p>
 
 <p align="center">
 {f'{chr(10)}  <br/>{chr(10)}'.join(res_pairs)}
 </p>
 
-<p align="center"><img src="assets/heading-formations.svg" alt="Formations en ligne" width="100%" /></p>
-
 <p align="center">
-{f'{chr(10)}  <br/>{chr(10)}'.join(form_pairs)}
-  <br/>
-  <a href="https://www.mes-formations-data.fr/formation/datacraft"><img src="assets/form-datacraft.svg" alt="DataCraft - bêta en préparation" width="99%" /></a>
+  <a href="https://www.mes-formations-data.fr/hard-mode">
+    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  {social_links}
+  <b>Formations en autonomie</b> : {formation_links} · <a href="https://www.mes-formations-data.fr/">tout le catalogue →</a>
 </p>
 """
 
@@ -933,7 +808,6 @@ def main() -> None:
         return
 
     write_svg("hero-bio.svg", svg_hero_bio(fonts))
-    write_svg("cta-hard-mode.svg", svg_cta_pill(fonts, "Hard Mode 1:1", 124, primary=True))
     write_svg("cta-livre.svg", svg_cta_pill(fonts, "Livre ENI · 600+ ex.", 150))
     write_svg("cta-site.svg", svg_cta_pill(fonts, "mes-formations-data.fr", 168))
     write_svg(
@@ -944,12 +818,15 @@ def main() -> None:
         "cta-datagyver.svg",
         svg_cta_pill(fonts, "DataGyver · 1 500+", 162, icon_path=ICON_SUBSTACK, icon_color="#a78bfa"),
     )
+    write_svg(
+        "cta-contact.svg",
+        svg_cta_pill(fonts, "Contact", 104, icon_path=ICON_MAIL, icon_color="#a78bfa"),
+    )
     write_svg("hard-mode.svg", svg_hard_mode(fonts))
 
     write_svg("heading-stack.svg", svg_heading(fonts, "Ma stack", "production-ready.", "100 % open source", "stack"))
     write_svg("heading-open-source.svg", svg_heading(fonts, "Outils", "open source.", "2 dépôts actifs", "os"))
     write_svg("heading-ressources.svg", svg_heading(fonts, "Ressources", "gratuites.", "8 dépôts & scénarios", "res"))
-    write_svg("heading-formations.svg", svg_heading(fonts, "Formations", "en ligne.", "mes-formations-data.fr", "form"))
 
     for cat_file, cat_label, dot_color, _ in STACK_ROWS:
         write_svg(cat_file, svg_cat_label(fonts, cat_label, dot_color))
@@ -959,13 +836,6 @@ def main() -> None:
 
     for item in RESOURCES:
         write_svg(item["file"], svg_resource_card(fonts, item))
-
-    for item in FORMATIONS:
-        write_svg(item["file"], svg_formation_card(fonts, item))
-    write_svg("form-datacraft.svg", svg_datacraft_card(fonts))
-
-    for item in SOCIALS:
-        write_svg(item["file"], svg_social_card(fonts, item))
 
     (ROOT / "README.md").write_text(build_readme(stats), encoding="utf-8")
     print("Generated all SVG assets and README.md successfully.")

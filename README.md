@@ -1,15 +1,24 @@
 <p align="center">
   <a href="https://www.mes-formations-data.fr">
-    <img src="assets/hero-bio.svg" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle. J'aide les data analysts à mettre en prod : du code relu, des dépôts qu'un autre reprend en dix minutes, des apps qui tournent sans eux." width="100%" />
+    <img src="assets/hero-bio.svg" alt="Gaël Penessot : mets en prod avec l'IA, sans perdre le contrôle." width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.mes-formations-data.fr/hard-mode"><img src="assets/cta-hard-mode.svg" alt="Hard Mode 1:1" height="30" /></a>
+  <b>J'aide les data analysts à mettre en prod</b> : du code relu, des dépôts qu'un autre reprend en dix minutes, des apps qui tournent sans eux.
+</p>
+
+<p align="center"><sub>
+  Formateur Python data (DataScientest, OpenClassrooms, LinkedIn Learning) · Jury chez Simplon<br/>
+  Auteur de <b>Business Intelligence avec Python</b> (ENI Éditions · 600+ ex. · 2e édition mi-décembre 2026)
+</sub></p>
+
+<p align="center">
   <a href="https://pim.ms/fXwQaXx"><img src="assets/cta-livre.svg" alt="Livre ENI · 600+ ex." height="30" /></a>
   <a href="https://www.mes-formations-data.fr/"><img src="assets/cta-site.svg" alt="mes-formations-data.fr" height="30" /></a>
   <a href="https://linkedin.com/in/gael-penessot"><img src="assets/cta-linkedin.svg" alt="LinkedIn · 30k+" height="30" /></a>
   <a href="https://pim.ms/t8Oupvs"><img src="assets/cta-datagyver.svg" alt="DataGyver · 1 500+" height="30" /></a>
+  <a href="mailto:gael.penessot@data-decision.io"><img src="assets/cta-contact.svg" alt="Contact : gael.penessot@data-decision.io" height="30" /></a>
 </p>
 
 <p align="center">
@@ -18,10 +27,11 @@
   </a>
 </p>
 
+<p align="center"><img src="assets/heading-open-source.svg" alt="Outils open source" width="100%" /></p>
+
 <p align="center">
-  <a href="https://www.mes-formations-data.fr/hard-mode">
-    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
-  </a>
+  <a href="https://github.com/gpenessot/StreamlitTurbo"><img src="assets/os-streamlitturbo.svg" alt="StreamlitTurbo" width="410" /></a>
+  <a href="https://github.com/gpenessot/streamlit-keep-alive"><img src="assets/os-keep-alive.svg" alt="streamlit-keep-alive" width="410" /></a>
 </p>
 
 <p align="center"><img src="assets/heading-stack.svg" alt="Ma stack production-ready" width="100%" /></p>
@@ -67,43 +77,28 @@
   </tr>
 </table>
 
-<p align="center"><img src="assets/heading-open-source.svg" alt="Outils open source" width="100%" /></p>
-
-<p align="center">
-  <a href="https://github.com/gpenessot/StreamlitTurbo"><img src="assets/os-streamlitturbo.svg" alt="StreamlitTurbo" width="49%" /></a>
-  <a href="https://github.com/gpenessot/streamlit-keep-alive"><img src="assets/os-keep-alive.svg" alt="streamlit-keep-alive" width="49%" /></a>
-</p>
-
 <p align="center"><img src="assets/heading-ressources.svg" alt="Ressources gratuites" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/gpenessot/business-intelligence-with-python-2nd-edition"><img src="assets/res-bi-2nd.svg" alt="business-intelligence-with-python-2nd-edition" width="49%" /></a>
-  <a href="https://github.com/gpenessot/business_intelligence_with_python"><img src="assets/res-bi-1st.svg" alt="business_intelligence_with_python" width="49%" /></a>
+  <a href="https://github.com/gpenessot/business-intelligence-with-python-2nd-edition"><img src="assets/res-bi-2nd.svg" alt="business-intelligence-with-python-2nd-edition" width="410" /></a>
+  <a href="https://github.com/gpenessot/business_intelligence_with_python"><img src="assets/res-bi-1st.svg" alt="business_intelligence_with_python" width="410" /></a>
   <br/>
-  <a href="https://www.mes-formations-data.fr/git-survie"><img src="assets/res-git-survie.svg" alt="Git Survie" width="49%" /></a>
-  <a href="https://github.com/gpenessot/pimp-your-portfolio"><img src="assets/res-portfolio.svg" alt="pimp-your-portfolio" width="49%" /></a>
+  <a href="https://www.mes-formations-data.fr/git-survie"><img src="assets/res-git-survie.svg" alt="Git Survie" width="410" /></a>
+  <a href="https://github.com/gpenessot/pimp-your-portfolio"><img src="assets/res-portfolio.svg" alt="pimp-your-portfolio" width="410" /></a>
   <br/>
-  <a href="https://github.com/gpenessot/awesome-dirty-datasets"><img src="assets/res-dirty.svg" alt="awesome-dirty-datasets" width="49%" /></a>
-  <a href="https://github.com/gpenessot/git-for-analysts-starter"><img src="assets/res-git-starter.svg" alt="git-for-analysts-starter" width="49%" /></a>
+  <a href="https://github.com/gpenessot/awesome-dirty-datasets"><img src="assets/res-dirty.svg" alt="awesome-dirty-datasets" width="410" /></a>
+  <a href="https://github.com/gpenessot/git-for-analysts-starter"><img src="assets/res-git-starter.svg" alt="git-for-analysts-starter" width="410" /></a>
   <br/>
-  <a href="https://github.com/gpenessot/api-pour-analystes"><img src="assets/res-api.svg" alt="api-pour-analystes" width="49%" /></a>
-  <a href="https://github.com/gpenessot/data-analyst-template"><img src="assets/res-template.svg" alt="data-analyst-template" width="49%" /></a>
-</p>
-
-<p align="center"><img src="assets/heading-formations.svg" alt="Formations en ligne" width="100%" /></p>
-
-<p align="center">
-  <a href="https://www.mes-formations-data.fr/formation/streamlit-unleashed"><img src="assets/form-streamlit.svg" alt="Streamlit Unleashed - 297 €" width="49%" /></a>
-  <a href="https://www.mes-formations-data.fr/formation/portfolio-impactant"><img src="assets/form-portfolio.svg" alt="Portfolio Impactant - 249 €" width="49%" /></a>
-  <br/>
-  <a href="https://www.mes-formations-data.fr/formation/sql-mastery-beta"><img src="assets/form-sql.svg" alt="SQL Mastery - 97 €" width="49%" /></a>
-  <a href="https://www.mes-formations-data.fr/formation/shipdata"><img src="assets/form-shipdata.svg" alt="ShipData - 49 €" width="49%" /></a>
-  <br/>
-  <a href="https://www.mes-formations-data.fr/formation/datacraft"><img src="assets/form-datacraft.svg" alt="DataCraft - bêta en préparation" width="99%" /></a>
+  <a href="https://github.com/gpenessot/api-pour-analystes"><img src="assets/res-api.svg" alt="api-pour-analystes" width="410" /></a>
+  <a href="https://github.com/gpenessot/data-analyst-template"><img src="assets/res-template.svg" alt="data-analyst-template" width="410" /></a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gael-penessot"><img src="assets/social-linkedin.svg" alt="LinkedIn - Gaël Penessot" width="32%" /></a>
-  <a href="https://pim.ms/t8Oupvs"><img src="assets/social-datagyver.svg" alt="Newsletter - DataGyver" width="32%" /></a>
-  <a href="mailto:gael.penessot@data-decision.io"><img src="assets/social-email.svg" alt="Contact direct - gael.penessot@data-decision.io" width="32%" /></a>
+  <a href="https://www.mes-formations-data.fr/hard-mode">
+    <img src="assets/hard-mode.svg" alt="Hard Mode : l'anti-bootcamp data (Git en équipe, software engineering, dev agentique)" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Formations en autonomie</b> : <a href="https://www.mes-formations-data.fr/formation/streamlit-unleashed">Streamlit Unleashed</a> · <a href="https://www.mes-formations-data.fr/formation/portfolio-impactant">Portfolio Impactant</a> · <a href="https://www.mes-formations-data.fr/formation/sql-mastery-beta">SQL Mastery</a> · <a href="https://www.mes-formations-data.fr/formation/shipdata">ShipData</a> · <a href="https://www.mes-formations-data.fr/">tout le catalogue →</a>
 </p>
