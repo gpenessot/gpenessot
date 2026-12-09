@@ -26,18 +26,18 @@
 
   <line x1="446" y1="22" x2="446" y2="230" stroke="#27272a" stroke-width="1"/>
 
-  <text x="470" y="32" fill="#e879f9" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12">REPOS PUBLICS LES PLUS ÉTOILÉS</text>
+  <text x="470" y="32" fill="#e879f9" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12">REPOS PUBLICS PHARES</text>
   <text x="470" y="70" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">pimp-your-portfolio</text>
   <text x="872" y="70" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">84 étoiles · 25 forks</text>
   <rect x="470" y="79" width="402" height="5" rx="2.5" fill="#141417"/>
   <rect x="470" y="79" width="402.0" height="5" rx="2.5" fill="#8b5cf6"/>
-  <text x="470" y="124" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">streamlit-app-template</text>
-  <text x="872" y="124" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">45 étoiles · 19 forks</text>
+  <text x="470" y="124" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">Automate-Presentation-Creati…</text>
+  <text x="872" y="124" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">25 étoiles · 3 forks</text>
   <rect x="470" y="133" width="402" height="5" rx="2.5" fill="#141417"/>
-  <rect x="470" y="133" width="215.4" height="5" rx="2.5" fill="#a78bfa"/>
-  <text x="470" y="178" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">Automate-Presentation-Creati…</text>
-  <text x="872" y="178" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">25 étoiles · 3 forks</text>
+  <rect x="470" y="133" width="119.6" height="5" rx="2.5" fill="#a78bfa"/>
+  <text x="470" y="178" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="13" font-weight="600">StreamlitTurbo</text>
+  <text x="872" y="178" text-anchor="end" fill="#fbbf24" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">16 étoiles · 4 forks</text>
   <rect x="470" y="187" width="402" height="5" rx="2.5" fill="#141417"/>
-  <rect x="470" y="187" width="119.6" height="5" rx="2.5" fill="#d946ef"/>
+  <rect x="470" y="187" width="76.6" height="5" rx="2.5" fill="#d946ef"/>
   <text x="470" y="231" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="12">43 dépôts actifs sur les 12 derniers mois</text>
 </svg>
