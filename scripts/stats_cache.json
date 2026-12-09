@@ -38,14 +38,14 @@
       "forks": 25
     },
     {
-      "name": "streamlit-app-template",
-      "stars": 45,
-      "forks": 19
-    },
-    {
       "name": "Automate-Presentation-Creation-with-Python",
       "stars": 25,
       "forks": 3
+    },
+    {
+      "name": "StreamlitTurbo",
+      "stars": 16,
+      "forks": 4
     }
   ]
 }

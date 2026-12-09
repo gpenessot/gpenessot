@@ -108,6 +108,11 @@ STACK_ROWS: list[tuple[str, str, str, list[tuple[str, str, str | None, str | Non
     ),
 ]
 
+# Encart "repos phares" de github-stats.svg : top 3 par étoiles, mais les repos
+# remplacés par un successeur sont exclus et les repos mis en avant toujours présents.
+OBSOLETE_REPOS = {"streamlit-app-template"}  # remplacé par StreamlitTurbo
+FEATURED_REPOS = {"StreamlitTurbo"}
+
 OPEN_SOURCE = [
     {
         "file": "os-streamlitturbo.svg",
@@ -353,17 +358,21 @@ def fetch_github_stats(username: str, cached: dict[str, Any]) -> dict[str, Any]:
         if pct > 0
     ]
 
+    ranked = sorted(
+        (r for r in own_repos if r["name"] not in OBSOLETE_REPOS),
+        key=lambda x: (int(x.get("stargazers_count", 0)), int(x.get("forks_count", 0))),
+        reverse=True,
+    )
+    featured = [r for r in ranked if r["name"] in FEATURED_REPOS]
+    others = [r for r in ranked if r["name"] not in FEATURED_REPOS]
+    picked = [r for r in ranked if r in featured or r in others[: 3 - len(featured)]]
     top_repos = [
         {
             "name": r["name"],
             "stars": int(r.get("stargazers_count", 0)),
             "forks": int(r.get("forks_count", 0)),
         }
-        for r in sorted(
-            own_repos,
-            key=lambda x: (int(x.get("stargazers_count", 0)), int(x.get("forks_count", 0))),
-            reverse=True,
-        )[:3]
+        for r in picked
     ]
 
     # Les stats commits/PR incluant les repos privés nécessitent un PAT (STATS_TOKEN).
@@ -548,7 +557,7 @@ def svg_github_stats(fonts: dict[str, str], stats: dict[str, Any]) -> str:
 
   <line x1="446" y1="22" x2="446" y2="230" stroke="#27272a" stroke-width="1"/>
 
-  <text x="470" y="32" fill="#e879f9" font-family="{FONT_MONO}" font-size="12">REPOS PUBLICS LES PLUS ÉTOILÉS</text>
+  <text x="470" y="32" fill="#e879f9" font-family="{FONT_MONO}" font-size="12">REPOS PUBLICS PHARES</text>
 {chr(10).join(repo_rows)}
   <text x="470" y="231" fill="#71717a" font-family="{FONT_MONO}" font-size="12">{active_repos_12m} dépôts actifs sur les 12 derniers mois</text>
 </svg>
