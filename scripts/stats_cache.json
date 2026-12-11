@@ -2,8 +2,8 @@
   "username": "gpenessot",
   "public_repos": 38,
   "own_repos": 37,
-  "stars": 240,
-  "forks": 69,
+  "stars": 241,
+  "forks": 68,
   "since_year": 2014,
   "commits_12m": 1412,
   "prs_12m": 77,
@@ -34,8 +34,8 @@
   "top_repos": [
     {
       "name": "pimp-your-portfolio",
-      "stars": 84,
-      "forks": 25
+      "stars": 85,
+      "forks": 24
     },
     {
       "name": "Automate-Presentation-Creation-with-Python",
